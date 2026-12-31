@@ -1,0 +1,120 @@
+{
+  "brand": "The Salon",
+  "tagline": "Book your visit the simple way.",
+  "theme": "rose",
+  "notice": "",
+  "hero": {
+    "title": "Book an appointment with our salon team",
+    "text": "Send us your name, phone number, the service and stylist you have in mind, plus the date and time that suit you. The owner reads every request and replies to you directly.",
+    "cta": "Book an appointment"
+  },
+  "highlights": [
+    {
+      "icon": "📝",
+      "title": "One short form",
+      "text": "Your name, phone number, service, stylist, preferred date, preferred time and email is all we ask for. Nothing else to fill in."
+    },
+    {
+      "icon": "📬",
+      "title": "A real person reads it",
+      "text": "Every request lands with the owner, who reviews it personally and replies to the email you gave us."
+    },
+    {
+      "icon": "📅",
+      "title": "You tell us when",
+      "text": "Share the date and time you would prefer and the stylist you would like to see. The owner sets the status of your request."
+    }
+  ],
+  "services": [
+    {
+      "icon": "✂️",
+      "title": "Haircuts",
+      "text": "Cuts for long, short and curly hair, shaped around what suits you. Tell us the stylist you would like in your request."
+    },
+    {
+      "icon": "🎨",
+      "title": "Colour",
+      "text": "Colour work, from a subtle refresh to a full change of shade. Add your preference in the service field of the form."
+    },
+    {
+      "icon": "💨",
+      "title": "Blow-dry and styling",
+      "text": "A blow-dry or styled finish for everyday plans or a special occasion. Request the date and time that fit your diary."
+    },
+    {
+      "icon": "🧖",
+      "title": "Hair treatments",
+      "text": "Treatments for hair that needs care and attention. Mention the treatment you are after when you send your request."
+    },
+    {
+      "icon": "🧔",
+      "title": "Beard grooming",
+      "text": "Beard shaping and tidying. Ask for the stylist you prefer and the time you would like."
+    },
+    {
+      "icon": "💍",
+      "title": "Occasion styling",
+      "text": "Styling for weddings, parties and other big days. Send your request early so the owner has time to read it."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Send the form",
+      "text": "Fill in your name, phone number, service, stylist, preferred date, preferred time and email."
+    },
+    {
+      "title": "The owner reads it",
+      "text": "Your request is reviewed by the owner, who sets its status."
+    },
+    {
+      "title": "You hear back",
+      "text": "The owner replies to the email you provided to talk through your request."
+    }
+  ],
+  "about": {
+    "title": "A salon that answers you personally",
+    "paragraphs": [
+      "This website exists for one reason: to make it easy to ask for an appointment. There is no account to create and no long questionnaire — just the details the salon needs to understand what you are looking for.",
+      "Every request is read by the owner, who sets the status of each one and gets back to you by email. That way the person who knows the diary is the same person who answers your message."
+    ],
+    "values": [
+      {
+        "icon": "🤝",
+        "title": "Personal attention",
+        "text": "Your request goes to the owner, not into an automated queue."
+      },
+      {
+        "icon": "🗒️",
+        "title": "Keep it simple",
+        "text": "One short form with only the details needed to understand your request."
+      },
+      {
+        "icon": "💬",
+        "title": "Straight answers",
+        "text": "If something in your request does not work, the owner will tell you directly by email."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I request an appointment?",
+      "a": "Use the 'Book an appointment' form and send your name, phone number, service, stylist, preferred date, preferred time and email. The owner reads every request."
+    },
+    {
+      "q": "What happens after I send the form?",
+      "a": "The owner reviews your request, sets its status, and replies to the email address you gave us to talk through the details."
+    },
+    {
+      "q": "Do I get an instant confirmation?",
+      "a": "No. The form sends a request, not a confirmed slot. The owner checks it and comes back to you by email."
+    },
+    {
+      "q": "Can I change or cancel, or pay online?",
+      "a": "Changes, cancellations and payment are not handled on this website. Reply to the owner's email, or call the salon, and the team will help you."
+    }
+  ],
+  "contact": {
+    "title": "Send your booking request",
+    "text": "Share the details of the appointment you would like and the owner will reply to you by email."
+  }
+}
