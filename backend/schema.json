@@ -1,0 +1,172 @@
+{
+  "title": "Salon Booking",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "services",
+      "label": "Our services",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Service",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "category",
+          "label": "Category",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "Hair",
+            "Nails",
+            "Skin",
+            "Barber"
+          ]
+        },
+        {
+          "name": "duration_min",
+          "label": "Duration (minutes)",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "description",
+          "label": "Description",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "seed": [
+        {
+          "name": "Haircut",
+          "description": "Basic cut and finish"
+        },
+        {
+          "name": "Hair Coloring",
+          "description": "Full color application"
+        },
+        {
+          "name": "Manicure",
+          "description": "Nail shaping and polish"
+        },
+        {
+          "name": "Facial",
+          "description": "Cleansing facial treatment"
+        }
+      ]
+    },
+    {
+      "name": "stylists",
+      "label": "Our stylists",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Stylist",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "role",
+          "label": "Role",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "Stylist",
+            "Senior Stylist",
+            "Barber",
+            "Colorist"
+          ]
+        },
+        {
+          "name": "specialty",
+          "label": "Specialty",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "bio",
+          "label": "Bio",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "seed": [
+        {
+          "name": "Stylist 1",
+          "specialty": "Hair",
+          "bio": "Available for weekday appointments"
+        },
+        {
+          "name": "Stylist 2",
+          "specialty": "Coloring",
+          "bio": "Available for weekend appointments"
+        },
+        {
+          "name": "Stylist 3",
+          "specialty": "Barber services",
+          "bio": "Available for morning appointments"
+        },
+        {
+          "name": "Stylist 4",
+          "specialty": "Coloring",
+          "bio": "Available for evening appointments"
+        }
+      ]
+    },
+    {
+      "name": "appointments",
+      "label": "Book an appointment",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "client_name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "service",
+          "label": "Service",
+          "type": "ref",
+          "required": true,
+          "from": "services"
+        },
+        {
+          "name": "stylist",
+          "label": "Stylist",
+          "type": "ref",
+          "required": true,
+          "from": "stylists"
+        },
+        {
+          "name": "date",
+          "label": "Preferred date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Preferred time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
